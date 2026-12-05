@@ -26,6 +26,10 @@ Katılımcılara ve hekimlere doğrudan doğru ekranı açan link verin:
 - Ebeveyn: `https://<uygulama-adresi>/?rol=ebeveyn&kod=A01`
 - Hekim: `https://<uygulama-adresi>/?rol=hekim&hekim=H1`
 
+**İngilizce ekran (yalnızca makale görselleri / hakem demosu için):** Herhangi bir linke `&dil=en` ekleyin. Örnek: `?rol=hekim&hekim=H1&dil=en`. Ebeveyn ve hekim ekranları İngilizce görünür. Araştırmacı paneli Türkçe kalır. Veritabanına yazılan değerler her iki dilde de Türkçedir, bu yüzden veri karışmaz. Katılımcılara `dil=en` içermeyen linkler verin. Telemetri kayıtlarında `dil` alanı bulunur.
+
+**Görünüm:** Renkler `.streamlit/config.toml`, logo `assets/` klasöründe. Pilot başladıktan sonra arayüzü değiştirmeyin; ilk ve son katılımcılar aynı arayüzü görmeli.
+
 Linkler şifre içermez. Hekim şifresini, ebeveyn PIN'ini yine kendisi girer. PIN'i linke **eklemeyin**.
 
 ## Kırmızı bayrak kuralları (`app.py` başındaki sabitler)
