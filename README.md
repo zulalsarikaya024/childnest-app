@@ -2,6 +2,7 @@
 
 [![tests](https://github.com/zulalsarikaya024/childnest-app/actions/workflows/tests.yml/badge.svg)](https://github.com/zulalsarikaya024/childnest-app/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908410.svg)](https://doi.org/10.5281/zenodo.24908410)
 
 **English summary.** ChildNest is a research platform for small usability and
 communication studies in remote paediatric symptom reporting. Parents record
