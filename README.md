@@ -1,5 +1,26 @@
 # ChildNest — Pilot Kullanılabilirlik Çalışması
 
+[![tests](https://github.com/zulalsarikaya024/childnest-app/actions/workflows/tests.yml/badge.svg)](https://github.com/zulalsarikaya024/childnest-app/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**English summary.** ChildNest is a research platform for small usability and
+communication studies in remote paediatric symptom reporting. Parents record
+their child's fever, symptoms and medication and see an immediate red-flag
+warning for danger signs; physicians review the reports and mark them as
+reviewed; researchers get usability, safety and communication metrics and CSV
+exports. It stores no directly identifying data and gives no medical advice.
+Add `?dil=en` to the app link for an English interface.
+
+- **Install and run:** `pip install -r requirements.txt` then `streamlit run app.py`
+  (without a Firebase key it runs in local demo mode; see *Kurulum* below).
+- **Tests:** `pip install -r requirements-dev.txt` then `pytest`.
+- **Contributing and support:** see [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Changes:** see [CHANGELOG.md](CHANGELOG.md).
+- **Citation:** see [CITATION.cff](CITATION.cff).
+- **License:** [MIT](LICENSE).
+
+---
+
 Uzaktan pediatrik semptom ve ilaç kaydı için **araştırma prototipi**.
 Ebeveyn-hekim iletişimini ve kullanılabilirliği değerlendiren pilot çalışma (25–30 ebeveyn, 5–10 hekim) için hazırlanmıştır.
 
@@ -99,3 +120,18 @@ Uygulama sunucu tarafında Admin SDK kullanır; tarayıcının veritabanına do�
 ```json
 { "rules": { ".read": false, ".write": false } }
 ```
+
+## Testler
+
+Testler uygulamanın tamamını yerel demo modunda (Firebase olmadan) çalıştırır:
+
+```bash
+pip install -r requirements.txt -r requirements-dev.txt
+pytest
+```
+
+Her değişiklikte GitHub Actions üzerinde otomatik çalışır.
+
+## Lisans ve atıf
+
+MIT lisansı ([LICENSE](LICENSE)). Bu yazılımı kullanırsanız lütfen [CITATION.cff](CITATION.cff) dosyasındaki bilgilerle atıf yapın.
