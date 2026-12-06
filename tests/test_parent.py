@@ -75,7 +75,7 @@ def test_parent_sees_physician_review(isolated_store):
     from conftest import physician_login
 
     fill_record(parent_with_profile("A01"), fever=37.5)
-    doc = physician_login()
+    doc = physician_login()  # A01 is H1's only real participant with a record
     doc.selectbox[1].set_value("Muayenede birlikte değerlendireceğiz.")
     button(doc, "incelendi").click().run()
 

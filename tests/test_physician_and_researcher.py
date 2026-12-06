@@ -10,6 +10,12 @@ def seed_records():
     fill_record(parent_with_profile("Z99"), fever=40.0, acknowledge=True)
 
 
+def select_participant(at, code):
+    option = next(o for o in at.selectbox[0].options if o.split()[0] == code)
+    at.selectbox[0].set_value(option).run()
+    return at
+
+
 def test_wrong_physician_password_is_rejected():
     at = physician_login(password="wrong")
     assert not at.selectbox
@@ -25,14 +31,14 @@ def test_physician_sees_only_assigned_and_test_participants():
 
 def test_summary_card_contains_the_record():
     seed_records()
-    at = physician_login("H1", "test-h1")
+    at = select_participant(physician_login("H1", "test-h1"), "A01")
     summary = at.code[0].value
     assert "A01" in summary and "39.5" in summary
 
 
 def test_review_is_stored_with_latency(isolated_store):
     seed_records()
-    at = physician_login("H1", "test-h1")
+    at = select_participant(physician_login("H1", "test-h1"), "A01")
     button(at, "incelendi").click().run()
     data = stored(isolated_store)
     assert data["incelemeler"]["A01"]["hekim"] == "H1"
