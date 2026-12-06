@@ -6,14 +6,14 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-06
+
+First public release, prepared for a pilot usability study.
+
 ### Added
 - MIT license, contributing guide, citation file and this changelog.
-- Automated test suite (Streamlit AppTest) and GitHub Actions workflow.
+- Automated test suite (Streamlit AppTest) and GitHub Actions workflows.
 - Draft software paper (`paper/`).
-
-## [0.1.0] - pilot-ready version
-
-### Added
 - Pseudonymous data model: participant codes (`A01`), child age in months and
   weight only.
 - Parent panel: symptom and medication form with immediate red-flag warning

@@ -11,6 +11,7 @@ repository-code: "https://github.com/zulalsarikaya024/childnest-app"
 url: "https://childnest-app-bwbbkpsxeydgxrr3dzjyxk.streamlit.app"
 license: MIT
 version: 0.1.0
+date-released: "2026-12-06"
 keywords:
   - paediatrics
   - telemedicine
