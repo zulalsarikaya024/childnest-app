@@ -11,8 +11,7 @@ def seed_records():
 
 
 def select_participant(at, code):
-    option = next(o for o in at.selectbox[0].options if o.split()[0] == code)
-    at.selectbox[0].set_value(option).run()
+    at.selectbox[0].set_value(code).run()  # list order depends on record times
     return at
 
 
