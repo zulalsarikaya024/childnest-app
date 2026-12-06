@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ChildNest: a research platform for studying parent–physician communication in remote paediatric symptom reporting"
+type: software
+authors:
+  - given-names: "Ayşe Zülal"
+    family-names: "Sarıkaya"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0005-0708-9970"
+repository-code: "https://github.com/zulalsarikaya024/childnest-app"
+url: "https://childnest-app-bwbbkpsxeydgxrr3dzjyxk.streamlit.app"
+license: MIT
+version: 0.1.0
+keywords:
+  - paediatrics
+  - telemedicine
+  - usability
+  - System Usability Scale
+  - parent–physician communication
+  - Streamlit
