@@ -7,7 +7,7 @@ authors:
   - given-names: "[Given name]"
     family-names: "[Family name]"
     affiliation: "Independent Researcher"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0005-0708-9970"
 repository-code: "https://github.com/zulalsarikaya024/childnest-app"
 url: "https://childnest-app-bwbbkpsxeydgxrr3dzjyxk.streamlit.app"
 license: MIT

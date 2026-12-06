@@ -10,7 +10,7 @@ tags:
 authors:
   # TODO: full name and ORCID
   - name: "[Given name] [Family name]"
-    orcid: 0000-0000-0000-0000
+    orcid: 0009-0005-0708-9970
     affiliation: 1
 affiliations:
   - name: Independent Researcher, Türkiye
