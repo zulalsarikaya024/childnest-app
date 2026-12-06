@@ -3,9 +3,8 @@ message: "If you use this software, please cite it as below."
 title: "ChildNest: a research platform for studying parent–physician communication in remote paediatric symptom reporting"
 type: software
 authors:
-  # TODO: replace with your full name and ORCID before the v0.1.0 release
-  - given-names: "[Given name]"
-    family-names: "[Family name]"
+  - given-names: "Ayşe Zülal"
+    family-names: "Sarıkaya"
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0005-0708-9970"
 repository-code: "https://github.com/zulalsarikaya024/childnest-app"

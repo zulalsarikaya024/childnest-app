@@ -8,8 +8,7 @@ tags:
   - usability
   - System Usability Scale
 authors:
-  # TODO: full name and ORCID
-  - name: "[Given name] [Family name]"
+  - name: Ayşe Zülal Sarıkaya
     orcid: 0009-0005-0708-9970
     affiliation: 1
 affiliations:
