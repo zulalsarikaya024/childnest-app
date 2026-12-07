@@ -6,6 +6,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- Synthetic study data generator (`demo/sentetik_veri.py`) with the app's data structure.
+- Reproducible analysis script (`demo/analiz.py`) that computes all outcome measures from a Firebase export or synthetic data, with an example report.
+
 ## [0.1.0] - 2026-12-06
 
 First public release, prepared for a pilot usability study.

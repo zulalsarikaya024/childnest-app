@@ -15,6 +15,7 @@ Add `?dil=en` to the app link for an English interface.
 - **Install and run:** `pip install -r requirements.txt` then `streamlit run app.py`
   (without a Firebase key it runs in local demo mode; see *Kurulum* below).
 - **Tests:** `pip install -r requirements-dev.txt` then `pytest`.
+- **Synthetic demo data and reproducible analysis:** see [demo/](demo/README.md).
 - **Contributing and support:** see [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Changes:** see [CHANGELOG.md](CHANGELOG.md).
 - **Citation:** see [CITATION.cff](CITATION.cff).
