@@ -1,0 +1,18 @@
+section,measure,value
+Participants,Parents with ≥1 record,30
+Participants,Physicians active,8
+Participants,Records,173
+Participants,"Records per parent, median (IQR)",6.0 (4.0–7.0)
+Usability,"Form completion time, s, median (IQR)",74.4 (57.5–102.6)
+Usability,Forms completed within 120 s,145/173 (84%)
+Usability,"SUS, parents, mean ± SD (n)",74.7 ± 11.6 (24)
+Usability,"SUS ≥ 68, parents",17/24 (71%)
+Usability,"SUS, physicians, mean ± SD (n)",75.6 ± 10.6 (8)
+Usability,"SUS ≥ 68, physicians",6/8 (75%)
+Safety,Records with a red flag,43/173 (25%)
+Safety,Red-flag warnings shown,43
+Safety,Warnings acknowledged,40/43 (93%)
+Safety,"Time to acknowledge, s, median (IQR)",6.2 (4.2–8.2)
+Communication,Records reviewed by a physician,129/173 (75%)
+Communication,"Review latency, h, median (IQR)",10.3 (5.4–18.1)
+Communication,Review notifications seen by parent,90/120 (75%)

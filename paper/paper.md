@@ -125,6 +125,10 @@ shows the parent and physician screens in English for reviewers, while values
 written to the database stay in Turkish so that data from both interfaces can
 be analysed together.
 
+A synthetic data generator and an analysis script (`demo/`) share the
+application's data model; the analysis reads a Firebase JSON export directly,
+so the outcome tables in a study report can be regenerated with one command.
+
 The test suite runs the complete application with Streamlit's AppTest in local
 mode and covers login and lockout, red-flag thresholds, record storage,
 physician visibility and review, SUS scoring, researcher metrics and PIN
@@ -137,12 +141,18 @@ use, not planned use. Replace this section with what happened: number of
 participants, period, ethics approval reference, and any resulting
 presentation, preprint or paper. -->
 
-ChildNest was developed for a pilot study of usability and parent–physician
-communication with 25–30 parents and 5–10 physicians in Türkiye. The study
-protocol measures form completion time, red-flag acknowledgement, physician
-review latency and SUS scores for both user groups, all of which are produced
-directly by the software. The platform is publicly deployed and documented so
-that other groups can reproduce or adapt the study.
+ChildNest was developed for a planned pilot study of usability and
+parent–physician communication with 25–30 parents and 5–10 physicians in
+Türkiye. To make the measurement pipeline reproducible before any participant
+data exist, the repository includes a synthetic data generator that produces a
+complete study (30 parents, 8 physicians, 8 weeks) in the app's own data
+format, and an analysis script that computes every outcome measure (form
+completion time, share of forms completed within two minutes, red-flag
+acknowledgement rate and time, physician review coverage and latency, and SUS
+scores for both groups) from either that synthetic data or a real database
+export. The same script will be used unchanged on the pilot data, so other
+groups can reproduce the analysis or reuse the platform and analysis for their
+own studies.
 
 # AI usage disclosure
 
