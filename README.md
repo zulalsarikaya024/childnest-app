@@ -18,7 +18,8 @@ Add `?dil=en` to the app link for an English interface.
 - **Synthetic demo data and reproducible analysis:** see [demo/](demo/README.md).
 - **Contributing and support:** see [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Changes:** see [CHANGELOG.md](CHANGELOG.md).
-- **Citation:** see [CITATION.cff](CITATION.cff).
+- **Preprint:** [10.5281/zenodo.25329619](https://doi.org/10.5281/zenodo.25329619) (not peer reviewed; synthetic data only).
+- **Citation:** see [CITATION.cff](CITATION.cff); software DOI [10.5281/zenodo.24908410](https://doi.org/10.5281/zenodo.24908410).
 - **License:** [MIT](LICENSE).
 
 ---

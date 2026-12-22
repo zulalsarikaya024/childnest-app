@@ -6,6 +6,14 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-22
+
+### Added
+- Link to the preprint in the README.
+
+### Changed
+- Removed the DOI field from `CITATION.cff`, because v0.2.0 was not archived by Zenodo after it was added. The software DOI is now given in the README.
+
 ## [0.2.0] - 2026-12-17
 
 ### Added
@@ -36,6 +44,7 @@ First public release, prepared for a pilot usability study.
 - Optional English interface (`?dil=en`) for screenshots and reviewer demos.
 - Local JSON demo mode when no Firebase key is configured.
 
-[Unreleased]: https://github.com/zulalsarikaya024/childnest-app/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/zulalsarikaya024/childnest-app/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/zulalsarikaya024/childnest-app/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/zulalsarikaya024/childnest-app/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/zulalsarikaya024/childnest-app/releases/tag/v0.1.0
